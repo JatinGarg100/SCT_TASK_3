@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="task3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-times-circle"></i> Ultimate Tic-Tac-Toe <i class="far fa-circle"></i></h1>
+        </header>
+        
+        <div class="game-panel">
+            <div class="controls">
+                <div class="mode-selector">
+                    <select id="game-mode">
+                        <option value="player">Player vs Player</option>
+                        <option value="computer">Player vs Computer</option>
+                    </select>
+                </div>
+                <div class="player-info">
+                    <div class="player-x active">
+                        <i class="fas fa-times"></i> Player X
+                    </div>
+                    <div class="player-o">
+                        <i class="far fa-circle"></i> Player O
+                    </div>
+                </div>
+                <button id="reset-btn" class="glow-button">
+                    <i class="fas fa-redo"></i> New Game
+                </button>
+            </div>
+            
+            <div class="status" id="status">Player X's turn</div>
+            
+            <div class="board" id="board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+        </div>
+        
+        <div class="scoreboard">
+            <div class="score-box">
+                <span class="score-label">X Wins:</span>
+                <span class="score-value" id="x-wins">0</span>
+            </div>
+            <div class="score-box">
+                <span class="score-label">Draws:</span>
+                <span class="score-value" id="draws">0</span>
+            </div>
+            <div class="score-box">
+                <span class="score-label">O Wins:</span>
+                <span class="score-value" id="o-wins">0</span>
+            </div>
+        </div>
+    </div>
+    
+    <audio id="click-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-arcade-game-jump-coin-216.mp3"></audio>
+    <audio id="win-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-winning-chimes-2015.mp3"></audio>
+    <audio id="draw-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-retro-arcade-lose-2027.mp3"></audio>
+    
+    <script src="task3.js"></script>
+</body>
+</html>
